@@ -1,0 +1,19 @@
+# LangChain core
+langchain
+langchain-core
+
+#  openAI Integration 
+openai
+langchain-openai
+
+# Hugging Face Integration 
+langchain-huggingface
+transformers
+huggingface-hub
+
+# Python variable management
+python-dotenv
+
+# Machine learning utilities
+numpy
+scikit-learn
